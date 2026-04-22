@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="status"></h2>
+
+    <SCRIPT>
+        const car= {brand:"tata",model:"punch",Fuel:"cng"};
+
+        const showcar= ({brand,model}) => {
+            const text = document. querySelector('#status');
+            text. innerText = `you are driving a ${brand} model ${model}`;
+            
+        }
+
+        showcar(car);
+    </SCRIPT>
+</body>
+</html>

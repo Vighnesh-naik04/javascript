@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>count:<span id="count">0</span></h2>
+    <button onclick="increase()">Increase</button>
+
+    <script>
+        let count = 0;
+
+        function oddOne(value) {
+            return value + 1;
+        }
+        function increase() {
+            count = oddOne(count);
+            document.querySelector('#count').innerText = count;
+        }
+            
+
+    </script>
+</body>
+</html>

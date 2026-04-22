@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="profile"></h2>
+    <button onclick="showprofile()">show profile</button>
+
+    <script>
+        let user ={
+            name:"kartik",
+            age:24,
+            department:"CSE"
+        };
+        
+        function showprofile(){
+            let {name, department} = user;
+            document.querySelector('#profile').innerText = name + " you are in the " + department + " department.";
+        }
+    </script>
+</body>
+</html>

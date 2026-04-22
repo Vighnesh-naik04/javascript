@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="main-title">original Heading</h1>
+    <button id="change-btn">Update page</button>
+
+    <script>
+        const title = document.querySelector('#main-title');
+        const btn = document.querySelector('#change-btn');
+
+        btn.addEventListener('click', () => {
+            title.innerText ="javascript is awesome!";
+
+            title.style.color = 'blue';
+            title.style.fontSize = '30px';
+        });
+        
+    </script>
+
+</body>
+</html>

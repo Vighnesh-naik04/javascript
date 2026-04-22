@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="text">Change my color</h1>
+    <button onclick="applycolor('red')">Red</button>
+    <button onclick="applycolor('green')">green</button>
+    <button onclick="applycolor('blue')">Blue</button>
+
+    <script>
+        const applycolor = (newColor) => {
+            const heading = document.querySelector('#text');
+            heading.style.color = newColor;
+        };
+    </script>
+</body>
+</html>
